@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: demo
+
+  data:
+    mongodb:
+      uri: mongodb+srv://rider:rider_12345@rider.ypsx9w0.mongodb.net/rider?retryWrites=true&w=majority&appName=Rider
+
+server:
+  port: 8081
+
+jwt:
+  secret: dGhpc2lzYXZlcnlsb25nYmFzZTY0c2VjcmV0a2V5MTIzNDU2
+  expiration: 3600000
