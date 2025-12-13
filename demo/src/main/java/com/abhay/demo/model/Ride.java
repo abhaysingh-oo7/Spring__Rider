@@ -18,6 +18,12 @@ public class Ride {
     private String status; // REQUESTED / ACCEPTED / COMPLETED
     private Date createdAt;
 
+    // NEW FIELDS for the second assignment
+    private String passengerUsername;
+    private String driverUsername;
+    private Double fare;        // total fare for the ride
+    private Double distanceKm;
+
     // getters & setters
     public String getId() { return id; }
     public void setId(String id) { this.id = id; }
@@ -39,4 +45,21 @@ public class Ride {
 
     public Date getCreatedAt() { return createdAt; }
     public void setCreatedAt(Date createdAt) { this.createdAt = createdAt; }
+
+    public String getPassengerUsername() {return passengerUsername;}
+
+    public void setPassengerUsername(String passengerUsername) {this.passengerUsername = passengerUsername;}
+
+    public String getDriverUsername() {return driverUsername;}
+    public void setDriverUsername(String driverUsername) {this.driverUsername = driverUsername;}
+
+    public Double getFare() {return fare;}
+
+    public void setFare(Double fare) {this.fare = fare;}
+
+    public Double getDistanceKm() {return distanceKm;}
+
+    public void setDistanceKm(Double distanceKm) {this.distanceKm = distanceKm;}
+
+
 }

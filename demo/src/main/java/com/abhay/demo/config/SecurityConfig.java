@@ -34,13 +34,12 @@ public class SecurityConfig {
                 .sessionManagement(session ->
                         session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(auth -> auth
-                        // ✅ PUBLIC ENDPOINTS
+                        // PUBLIC ENDPOINTS
                         .requestMatchers("/api/auth/**").permitAll()
-
-                        // ✅ EVERYTHING ELSE REQUIRES AUTH (JWT)
+                        .requestMatchers("/api/health").permitAll()
+                        // EVERYTHING ELSE REQUIRES AUTH (JWT)
                         .anyRequest().authenticated()
                 )
-                // optional: disable default login form/basic
                 .httpBasic(httpBasic -> httpBasic.disable())
                 .formLogin(form -> form.disable())
                 .authenticationProvider(authenticationProvider())
@@ -48,6 +47,7 @@ public class SecurityConfig {
 
         return http.build();
     }
+
 
     @Bean
     public AuthenticationProvider authenticationProvider() {
