@@ -12,3 +12,13 @@ server:
 jwt:
   secret: dGhpc2lzYXZlcnlsb25nYmFzZTY0c2VjcmV0a2V5MTIzNDU2
   expiration: 3600000
+
+
+                          # Swagger / OpenAPI config
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true

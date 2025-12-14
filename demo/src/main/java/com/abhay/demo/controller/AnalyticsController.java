@@ -4,11 +4,15 @@ import com.abhay.demo.service.AnalyticsService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.bson.Document;
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
+
 
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/analytics")
+@SecurityRequirement(name = "Authorization")
+
 public class AnalyticsController {
 
     private final AnalyticsService analyticsService;
